@@ -91,6 +91,23 @@ export const PRODUCT_ACTIONS = {
       newTab: false,
     },
   ],
+  'nexo-factura': [
+    {
+      label: 'Contactar por WhatsApp',
+      url: getWhatsAppLink('Hola, me interesa conocer Nexo Factura.'),
+      kind: 'whatsapp',
+      newTab: true,
+    },
+    {
+      label: 'Contactar por correo',
+      url: getEmailLink(
+        'Consulta sobre Nexo Factura',
+        'Hola, me interesa conocer Nexo Factura.',
+      ),
+      kind: 'email',
+      newTab: false,
+    },
+  ],
   'nexocotiza': [
     {
       label: 'Visitar NexoCotiza',

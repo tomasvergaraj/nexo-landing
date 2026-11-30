@@ -64,6 +64,25 @@ const projects = [
     logoAlt: 'Logo de Nexo POS',
   },
   {
+    id: 'nexo-factura',
+    name: 'Nexo Factura',
+    category: 'Facturación electrónica · SII Chile',
+    description:
+      'Plataforma de facturación electrónica (DTE) conforme al modelo del SII: facturas, boletas y notas de crédito/débito, con timbre TED, firma XMLDSig y envío al SII. Backend Java 21 / Spring Boot 3, frontend React y PostgreSQL. Gestión de folios (CAF), libros de compra/venta (IECV), RCOF y contingencia cuando el SII no está disponible. Multiempresa con certificado cifrado por emisor.',
+    tags: ['Java 21', 'Spring Boot 3', 'React', 'TypeScript', 'PostgreSQL', 'Flyway', 'Docker'],
+    features: [
+      'Emisión de facturas, boletas y notas de crédito/débito',
+      'Timbre TED, firma XMLDSig y envío al SII',
+      'Folios CAF, libros IECV y reporte RCOF',
+      'Contingencia con reintento individual y masivo',
+      'Multiempresa con certificado PKCS#12 cifrado',
+      'Validación XSD pre-firma y PDF con timbre PDF417',
+    ],
+    platform: 'Plataforma Web SaaS',
+    logoSrc: '/nexo-factura-logo.png',
+    logoAlt: 'Logo de Nexo Factura',
+  },
+  {
     id: 'nexocotiza',
     name: 'NexoCotiza',
     category: 'Webapp · Cotizaciones',
